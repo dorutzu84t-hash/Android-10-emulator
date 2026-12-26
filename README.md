@@ -1,0 +1,2 @@
+# Android-10-emulator
+I create this emulator for you to run android on windows: XP, Vista, 7, 8.0, 8.1, 10 and 11.
